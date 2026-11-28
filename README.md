@@ -39,8 +39,6 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://skillicons.dev/icons?i=postgres,prisma,redis,docker,vercel,cloudflare,git&perline=10" alt="Dados e infraestrutura"/>
 </p>
 
-**Também no dia a dia:** BullMQ · Socket.io · LiveKit · Baileys · pgvector · Microsoft Entra ID · Railway · VPS próprio · Devcontainer
-
 ## 📐 Como eu trabalho
 
 - **Gap analysis antes de propor solução**: entender o que existe antes de construir
