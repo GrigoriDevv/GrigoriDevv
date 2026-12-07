@@ -13,28 +13,18 @@
 
 ---
 
-## 🚀 Sobre mim
+##  Sobre mim
 
 Construo software de ponta a ponta: da **proposta comercial** ao **deploy em produção**. Meu foco é entregar **sistemas com IA que funcionam de verdade** (RAG, chatbots, automações), com arquitetura limpa e serviços bem separados (API, worker, agente e frontend).
 
-- 🏢 Fundador da **Navoxi**, software house baseada em Salvador/BA
-- 🧠 Especialista em **IA aplicada** (Anthropic API, RAG com pgvector, agentes locais)
-- 🎓 Cursando Engenharia de Software na **UniRuy | Wyden**
-- 🛠️ Freelancer desde 2017 (suporte de TI) e em React desde 2024
-- 🎯 Escolho tecnologia pelo **problema**, não pela moda
-
-## 🔨 No que estou trabalhando
-
-| Projeto | O que é |
-|---|---|
-| **Elo+** | Painel + API para clínicas: agendamento, teleconsulta (LiveKit), WhatsApp, chatbot e prontuário |
-| **Navoxi LMS** | Plataforma de ensino em produção (Next.js + Spring Boot) com foco em segurança, avaliação e certificados |
-| **PMI — Plataforma de Monitoramento Inteligente** | Dados, governança, dashboards, fluxos e IA em um único ambiente low-code |
-| **Chatbots de WhatsApp** | Atendimento automatizado com transferência em tempo real para atendente humano |
+-  Fundador da **Navoxi**, software house baseada em Salvador/BA
+-  Especialista em **IA aplicada** (Anthropic API, RAG com pgvector, agentes locais)
+-  Cursando Engenharia de Software na **UniRuy | Wyden**
+-  Freelancer desde 2017 (suporte de TI) e em React desde 2024
 
 ## 🧰 Stack
 
-**⚙️ Backend (foco principal)**
+** Backend (foco principal)**
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
@@ -44,7 +34,7 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
 </p>
 
-**🎨 Frontend**
+** Frontend**
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
@@ -57,7 +47,7 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui"/>
 </p>
 
-**🧠 IA aplicada**
+** IA aplicada**
 <p>
   <img src="https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API"/>
   <img src="https://img.shields.io/badge/RAG_+_pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="RAG + pgvector"/>
@@ -65,14 +55,14 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://img.shields.io/badge/WhatsApp_Bots-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Bots"/>
 </p>
 
-**🗄️ Dados**
+** Dados**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 </p>
 
-**☁️ Infra & DevOps**
+** Infra & DevOps**
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
@@ -80,14 +70,14 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-## 📐 Como eu trabalho
+##  Como eu trabalho
 
 - **Gap analysis antes de propor solução**: entender o que existe antes de construir
 - **Conventional Commits** e separação estrita de serviços
 - **Segurança e LGPD** desde o desenho, não como remendo
 - **Honestidade sobre nível de experiência**: prefiro entregar o que prometo
 
-## 📫 Vamos conversar?
+##  Vamos conversar?
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=GrigoriDevv&theme=youtube-dark&hide_border=true&border_radius=5.4&locale=pt_BR" alt="GitHub Streak">
