@@ -34,7 +34,7 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
 </p>
 
-** Frontend**
+**Frontend**
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
@@ -47,7 +47,7 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui"/>
 </p>
 
-** IA aplicada**
+**IA aplicada**
 <p>
   <img src="https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API"/>
   <img src="https://img.shields.io/badge/RAG_+_pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="RAG + pgvector"/>
@@ -55,14 +55,14 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
   <img src="https://img.shields.io/badge/WhatsApp_Bots-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Bots"/>
 </p>
 
-** Dados**
+**Dados**
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 </p>
 
-** Infra & DevOps**
+**Infra & DevOps**
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
