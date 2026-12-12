@@ -22,8 +22,17 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: America/Bahia
+          config_display: large
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_ignored: html, css
+          plugin_lines: yes
+          plugin_lines_sections: base, repositories
+          plugin_lines_repositories_limit: 4
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user
+          plugin_notable: yes
+          plugin_notable_from: all
+          plugin_notable_repositories: yes
