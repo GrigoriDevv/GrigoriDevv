@@ -11,6 +11,7 @@ permissions:
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    environment: METRICS_TOKEN
     steps:
       - uses: lowlighter/metrics@latest
         with:
