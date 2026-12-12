@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="GrigoriDev" width="100%"/>
+  <img src="assets/banner.svg" alt="GrigoriDev" width="100%"/>
 </p>
 
 <p align="center">
