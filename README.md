@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="GrigoriDev" width="100%"/>
+</p>
+
 <h1 align="center">Olá, eu sou o Gabriel 👋</h1>
 
 <p align="center">
@@ -80,10 +84,6 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
 ##  Vamos conversar?
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=GrigoriDevv&theme=youtube-dark&hide_border=true&border_radius=5.4&locale=pt_BR" alt="GitHub Streak">
-</p>
-
-<p align="center">
   <a href="https://linkedin.com/in/gabriel-santos-441a25355"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://instagram.com/devgrigori"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:gabrielgrigori8@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
@@ -91,7 +91,8 @@ Construo software de ponta a ponta: da **proposta comercial** ao **deploy em pro
 
 Projeto, parceria ou vaga: dê uma olhada no meu [portfólio](https://gabriel-showcase-hub.lovable.app) ou abra uma issue/mensagem por aqui.
 
+##  Métricas
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GrigoriDevv&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrigoriDevv&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="150"/>
+  <img src="github-metrics.svg" alt="Métricas do GitHub de GrigoriDevv"/>
 </p>
